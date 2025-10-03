@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tresse Élégante - Gestion de Rendez-vous</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style/styles.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <nav class="navbar">
+                <div class="logo">
+                    <i class="fas fa-braided"></i>
+                    <span>Tresse Élégante</span>
+                </div>
+                <div class="nav-links">
+                    <a href="#" class="active">Accueil</a>
+                    <a href="#services">Services</a>
+                    <a href="#booking">Prendre RDV</a>
+                    <a href="#testimonials">Avis</a>
+                    <a href="#contact">Contact</a>
+                </div>
+                <div class="auth-buttons">
+                    <button class="btn btn-outline">Connexion</button>
+                    <button class="btn btn-primary">Inscription</button>
+                </div>
+                <div class="mobile-menu">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <h1>L'Art du Tressage Réinventé</h1>
+            <p>Découvrez une expérience de coiffure unique avec nos spécialistes du tressage. Prenez rendez-vous en ligne et transformez votre style en quelques clics.</p>
+            <div class="hero-buttons">
+                <button class="btn btn-primary">Prendre RDV</button>
+                <button class="btn btn-outline">Découvrir nos services</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="section" id="services">
+        <div class="container">
+            <h2 class="section-title">Nos Services de Tressage</h2>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-img">
+                        <i class="fas fa-crown"></i>
+                    </div>
+                    <div class="service-content">
+                        <h3>Tresses Africaines</h3>
+                        <p>Des tresses traditionnelles et modernes pour sublimer votre beauté naturelle.</p>
+                        <div class="service-price">
+                            <span class="price">À partir de 50€</span>
+                            <button class="btn btn-outline">Réserver</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="service-card">
+                    <div class="service-img">
+                        <i class="fas fa-feather"></i>
+                    </div>
+                    <div class="service-content">
+                        <h3>Box Braids</h3>
+                        <p>Des nattes carrées élégantes et durables, personnalisables selon vos envies.</p>
+                        <div class="service-price">
+                            <span class="price">À partir de 80€</span>
+                            <button class="btn btn-outline">Réserver</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="service-card">
+                    <div class="service-img">
+                        <i class="fas fa-water"></i>
+                    </div>
+                    <div class="service-content">
+                        <h3>Fulani Braids</h3>
+                        <p>Inspirées des traditions peules, ces tresses ajoutent une touche d'élégance ethnique.</p>
+                        <div class="service-price">
+                            <span class="price">À partir de 70€</span>
+                            <button class="btn btn-outline">Réserver</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Booking Section -->
+    <section class="section booking" id="booking">
+        <div class="container">
+            <h2 class="section-title">Prendre Rendez-vous</h2>
+            <div class="booking-container">
+                <div class="booking-form">
+                    <form id="booking-form">
+                        <div class="form-group">
+                            <label for="service">Service</label>
+                            <select id="service" class="form-control">
+                                <option value="">Sélectionnez un service</option>
+                                <option value="tresses-africaines">Tresses Africaines</option>
+                                <option value="box-braids">Box Braids</option>
+                                <option value="fulani-braids">Fulani Braids</option>
+                                <option value="cornrows">Cornrows</option>
+                                <option value="tresses-couronne">Tresses Couronne</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="date">Date</label>
+                            <input type="date" id="date" class="form-control">
+                        </div>
+                        <div class="form-group">
+                            <label>Heure</label>
+                            <div class="time-slots">
+                                <div class="time-slot">09:00</div>
+                                <div class="time-slot">10:30</div>
+                                <div class="time-slot">12:00</div>
+                                <div class="time-slot">14:00</div>
+                                <div class="time-slot">15:30</div>
+                                <div class="time-slot">17:00</div>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="name">Nom complet</label>
+                            <input type="text" id="name" class="form-control" placeholder="Votre nom">
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" class="form-control" placeholder="Votre email">
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">Téléphone</label>
+                            <input type="tel" id="phone" class="form-control" placeholder="Votre numéro">
+                        </div>
+                        <button type="submit" class="btn btn-primary" style="width: 100%;">Confirmer le rendez-vous</button>
+                    </form>
+                </div>
+                <div class="booking-image">
+                    <i class="fas fa-calendar-alt"></i>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="section testimonials" id="testimonials">
+        <div class="container">
+            <h2 class="section-title">Ce Que Disent Nos Clients</h2>
+            <!-- <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        "Je suis ravie de mes box braids ! Le rendu est exactement comme je l'imaginais. Le salon est très accueillant et la coiffeuse à l'écoute."
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">A</div>
+                        <div class="author-info">
+                            <h4>Amandine T.</h4>
+                            <p>Client depuis 2022</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        "La prise de rendez-vous en ligne est tellement pratique ! Plus besoin d'appeler, je peux réserver à n'importe quelle heure. Et le résultat est toujours au top."
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">S</div>
+                        <div class="author-info">
+                            <h4>Sophie K.</h4>
+                            <p>Client depuis 2021</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        "J'ai essayé les Fulani braids pour la première fois et j'adore ! C'est confortable, élégant et ça tient super bien. Je recommande vivement."
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">M</div>
+                        <div class="author-info">
+                            <h4>Mariam D.</h4>
+                            <p>Nouvelle cliente</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div> -->
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>Tresse Élégante</h3>
+                    <p>Votre salon de tressage de confiance, alliant tradition et modernité pour sublimer votre beauté naturelle.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-tiktok"></i></a>
+                        <a href="#"><i class="fab fa-pinterest"></i></a>
+                    </div>
+                </div>
+                <div class="footer-column">
+                    <h3>Liens Rapides</h3>
+                    <ul class="footer-links">
+                        <li><a href="#">Accueil</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#booking">Prendre RDV</a></li>
+                        <li><a href="#testimonials">Avis Clients</a></li>
+                        <li><a href="#">Blog</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Services</h3>
+                    <ul class="footer-links">
+                        <li><a href="#">Tresses Africaines</a></li>
+                        <li><a href="#">Box Braids</a></li>
+                        <li><a href="#">Fulani Braids</a></li>
+                        <li><a href="#">Cornrows</a></li>
+                        <li><a href="#">Tresses Couronne</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Contact</h3>
+                    <ul class="footer-links">
+                        <li><i class="fas fa-map-marker-alt"></i> 123 Avenue des Tresses, Paris</li>
+                        <li><i class="fas fa-phone"></i> +33 1 23 45 67 89</li>
+                        <li><i class="fas fa-envelope"></i> contact@tresse-elegante.fr</li>
+                        <li><i class="fas fa-clock"></i> Lun-Sam: 9h-19h</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Tresse Élégante. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js">
+    </script>
+</body>
+</html>
